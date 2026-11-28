@@ -1,30 +1,124 @@
-# Fatma Yaren Birben Portfolio
+# Fatma Yaren Birben — Portfolio
 
-A bold, editorial personal portfolio for Fatma Yaren Birben, a multilingual Search Quality and AI Evaluation Specialist. The design is built directly from the supplied PowerPoint: it uses the same textured background, exact orange and green theme colors, and the custom `yb` heart logo.
+**Search Quality & AI Evaluation Specialist**  
+*I make AI answers worth trusting.*
 
-## Features
+Personal portfolio showcasing professional experience, evaluation capabilities, research, and selected projects across search quality, AI/LLM response evaluation, data annotation, SEO, and AI-supported digital marketing.
 
-- Distinct home, projects, gallery, about, and contact pages
-- Five structured case studies spanning LLM evaluation, search quality, localization, e-commerce, and international market research
-- Responsive evidence gallery using Netlify Image CDN for on-demand resizing and format negotiation
-- Netlify Forms contact flow with honeypot spam protection and an in-page success state
-- Responsive, accessible navigation and reduced-motion support
+🌐 **Live portfolio:** https://www.yarenbirben.com.tr/  
+💼 **LinkedIn:** https://www.linkedin.com/in/fatmayarenbirben  
+💻 **GitHub:** https://github.com/fyarenb
 
-## Technology
+---
 
-- TanStack Start and TanStack Router
-- React 19 and TypeScript
-- Tailwind CSS 4 entry pipeline with a custom CSS design system
-- Netlify Image CDN
-- Netlify Forms
+## About the Portfolio
+
+This website brings together selected work and practical projects related to evaluating the quality of search results and AI-generated responses, improving information quality, and applying AI to digital marketing and research workflows.
+
+The portfolio is organised around four evaluation principles:
+
+- **Relevance** — Does the result or response match the user's intent?
+- **Accuracy** — Is the information correct and supported?
+- **Safety** — Is the content appropriate and safe?
+- **Readability** — Is the information clear, coherent, and useful?
+
+## Areas of Focus
+
+- Search Quality Evaluation and Web Search Rating
+- AI and LLM Response Evaluation
+- Data Annotation and AI Training Data Quality
+- Search Relevance and Page Quality Assessment
+- Multilingual Content and Translation Evaluation (Turkish ↔ English)
+- SEO and AI-supported Marketing Research
+- E-commerce and International Market Research
+
+## Selected Projects
+
+The live portfolio includes selected case studies and practical work covering areas such as:
+
+- **AI and LLM evaluation:** assessing AI-generated answers for usefulness, factual quality, relevance, and safety.
+- **Search quality:** evaluating search results, page quality, intent satisfaction, and content relevance.
+- **AI marketing and visibility research:** exploring how brands appear across AI-powered search and answer platforms.
+- **E-commerce and market research:** analysing product, brand, and market information.
+- **Content and campaign projects:** developing research-led marketing and content deliverables.
+
+### SheiLa AI
+
+**SheiLa AI** is a research and opportunity intelligence agent concept developed as a practical AI project. It brings together research interests across AI, AI Search, AEO, GEO, SEO, search quality, data annotation, digital marketing, e-commerce, and relevant career opportunities.
+
+Live project: https://sheila-ai-one.vercel.app/
+
+For project details and examples, visit the portfolio's project and AI Lab sections.
+
+## Technology Stack
+
+### Application
+- React 19
+- TypeScript
+- TanStack Start
+- TanStack Router
+- Vite 7
+- Nitro
+- Tailwind CSS 4
+- Radix UI
+- Lucide React
+- Zod
+- Content Collections
+
+### Forms, Analytics and Deployment
+- **Formspree** — contact and feedback form handling
+- **Vercel Analytics** — website analytics
+- **Vercel** — hosting and deployment
+- **Natro** — domain and DNS management
+
+### Development Environment
+- Node.js
+- pnpm
+- Git and GitHub
+- Git Bash
+- Notepad++ (code editor)
+
+## Design and User Experience
+
+- Responsive layout for desktop, tablet, and mobile screens
+- Minimal, modern visual direction with a distinctive orange-led colour palette
+- Custom visual identity and portfolio assets
+- Structured project presentation and evidence gallery
+- SEO metadata and social sharing metadata (Open Graph and Twitter)
+- Favicon and custom social preview image
+- Accessibility-conscious interface details, including readable layouts and reduced-motion considerations
 
 ## Run Locally
 
+### Prerequisites
+- Node.js
+- pnpm
+
+### Installation
+
 ```bash
+git clone https://github.com/fyarenb/yarenbportfolio.git
+cd yarenbportfolio
 pnpm install
-netlify dev --port 8889
+pnpm dev
 ```
 
-Open `http://localhost:8889`.
+The development server runs at the local address shown in the terminal (the configured Vite development port is 3000).
 
-Portfolio copy and structured case-study data live in `src/lib/portfolio.ts`. Supplied visual assets are stored in `public/assets`, while responsive transformations are requested from `/.netlify/images` at runtime.
+### Production Build
+
+```bash
+pnpm build
+```
+
+## Repository
+
+This repository contains the source code and assets for the portfolio website. The production website is deployed through Vercel.
+
+## Contact
+
+For professional opportunities, collaboration, or questions about the projects:
+
+- **Portfolio:** https://www.yarenbirben.com.tr/
+- **LinkedIn:** https://www.linkedin.com/in/fatmayarenbirben
+- **GitHub:** https://github.com/fyarenb
