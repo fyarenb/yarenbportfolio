@@ -51,7 +51,7 @@ function SiteLayout() {
             </Link>
           ))}
         </nav>
-        <a href="/contact#contact-section" className="header-cta">Say Hello <ArrowUpRight size={16} strokeWidth={2.5} /></a>
+        <a href="/contact#contact-section" className="header-cta"><span className="header-cta-label">Say Hello</span> <ArrowUpRight size={16} strokeWidth={2.5} /></a>
       </header>
       <main><Outlet /></main>
       <footer className="site-footer">
