@@ -1,5 +1,5 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { ArrowUpRight, CalendarDays, CircleCheck, FileText, Github, Linkedin } from 'lucide-react'
+import { CircleCheck } from 'lucide-react'
 import { useState } from "react"
 
 export const Route = createFileRoute('/contact')({ component: ContactPage })
@@ -70,23 +70,6 @@ function ContactPage() {
       <section className="contact-copy">
         <span className="eyebrow">Contact</span>
         <h1>Let’s make the answer<br /><em>better together.</em></h1>
-        <div className="social-list">
-          <a href="https://www.linkedin.com/in/fatmayarenbirben" target="_blank" rel="noreferrer">
-            <Linkedin />
-            <span><small>LinkedIn</small>fatmayarenbirben</span>
-            <ArrowUpRight />
-          </a>
-          <a href="https://github.com/fyarenb" target="_blank" rel="noreferrer">
-            <Github />
-            <span><small>GitHub</small>fyarenb</span>
-            <ArrowUpRight />
-          </a>
-          <a href="https://calendar.app.google/vhcY7T5myEAJpQ9U8" target="_blank" rel="noreferrer">
-      <CalendarDays />
-       <span><small className="booking-label">BOOKING</small>Schedule a Meeting</span>
-       <ArrowUpRight />
-        </a>
-        </div>
       </section>
       <section className="contact-form-side">
         <section className="form-card">
@@ -122,11 +105,11 @@ function ContactPage() {
                 <textarea name="message" required rows={6} placeholder="Tell me a little about the project, role, or idea…" />
               </label>
               <button className="button button-primary submit-button" type="submit" disabled={sending}>
-                {sending ? 'Sending...' : 'Send message'} <ArrowUpRight size={18} />
+                {sending ? 'Sending...' : 'Send message'}
               </button>
               {error && (
                 <p className="form-error">
-                  Something went wrong. Please try again or email me directly.
+                  Something went wrong. Please try again.
                 </p>
               )}
             </form>
@@ -136,10 +119,10 @@ function ContactPage() {
           <span className="eyebrow">Feedback / Suggestions</span>
           {feedbackSubmitted ? (
             <div className="form-success">
-           <CircleCheck />
-             <h2>Thank you!</h2>
-             <p>Your feedback has been sent successfully.</p>
-             </div>
+              <CircleCheck />
+              <h2>Thank you!</h2>
+              <p>Your feedback has been sent successfully.</p>
+            </div>
           ) : (
             <>
               <textarea
@@ -156,7 +139,6 @@ function ContactPage() {
                 disabled={feedbackSending}
               >
                 {feedbackSending ? 'Sending...' : 'Submit Feedback'}
-                <ArrowUpRight size={18} aria-hidden="true" />
               </button>
               {feedbackError && (
                 <p className="form-error">Something went wrong. Please try again.</p>
