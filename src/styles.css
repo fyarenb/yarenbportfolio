@@ -4221,3 +4221,26 @@ body {
   transform: translateX(3px) !important;
   box-shadow: none !important;
 }
+
+
+/* Restore the original outlined Say hello CTA, with its directional arrow */
+.header-cta {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 9px !important;
+  padding: 12px 17px !important;
+  border: 1px solid var(--green) !important;
+  background: transparent !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+  transform: none !important;
+}
+.header-cta:hover {
+  color: var(--white) !important;
+  background: var(--green) !important;
+  transform: translate(-2px, -2px) !important;
+  box-shadow: 4px 4px 0 var(--orange) !important;
+}
