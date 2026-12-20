@@ -61,13 +61,6 @@ function ProjectsPage() {
           </article>
         ))}
       </section>
-
-      <section className="project-cta page-grid">
-        <p>Have a model, market, or messy question that needs a sharper human lens?</p>
-        <a href="mailto:yarenbirben11@gmail.com" className="button button-primary cta-yellow">
-          Let’s compare notes <ArrowUpRight size={18} />
-        </a>
-      </section>
     </div>
   )
 }
