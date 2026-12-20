@@ -4185,3 +4185,21 @@ body {
   width: 1.2em;
   height: 1.2em;
 }
+
+
+/* Contact preview: bring the form closer to the headline */
+@media (min-width: 761px) {
+  .contact-page {
+    padding-top: 72px !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .contact-page {
+    padding-top: 38px !important;
+    gap: 24px !important;
+  }
+  .contact-copy h1 {
+    margin-bottom: 0 !important;
+  }
+}
