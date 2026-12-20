@@ -4265,3 +4265,10 @@ body {
   display: block !important;
   vertical-align: middle !important;
 }
+
+
+/* Raise the complete Say Hello frame, label, and arrow by 1px */
+.header-cta {
+  position: relative !important;
+  top: -1px !important;
+}
