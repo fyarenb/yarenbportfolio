@@ -4247,3 +4247,11 @@ body {
   transform: translate(-2px, -2px) !important;
   box-shadow: 4px 4px 0 var(--orange) !important;
 }
+
+
+/* Match mobile Say Hello label size to the mobile navigation */
+@media screen and (max-width: 760px) {
+  .header-cta {
+    font-size: 6.24pt !important;
+  }
+}
