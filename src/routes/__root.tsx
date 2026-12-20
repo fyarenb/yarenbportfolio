@@ -1,5 +1,5 @@
 import { HeadContent, Link, Outlet, Scripts, createRootRoute } from '@tanstack/react-router'
-import { ArrowUpRight, Heart } from 'lucide-react'
+import { Heart } from 'lucide-react'
 import { Analytics } from '@vercel/analytics/react'
 import '../styles.css'
 
@@ -66,10 +66,6 @@ function SiteLayout() {
             </Link>
           ))}
         </nav>
-
-        <a className="header-cta" href="mailto:yarenbirben11@gmail.com">
-          Say hello <ArrowUpRight size={16} />
-        </a>
       </header>
 
       <main>
