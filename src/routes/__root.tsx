@@ -17,32 +17,18 @@ export const Route = createRootRoute({
     meta: [
       { charSet: 'utf-8' },
       { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-      {
-        name: 'description',
-        content:
-          'Portfolio of Fatma Yaren Birben, a multilingual Search Quality and AI Evaluation Specialist.',
-      },
+      { name: 'description', content: 'Portfolio of Fatma Yaren Birben, a multilingual Search Quality and AI Evaluation Specialist.' },
       { title: 'Fatma Yaren Birben | Portfolio' },
-
       { property: 'og:title', content: 'Fatma Yaren Birben | Portfolio' },
-      {
-        property: 'og:description',
-        content:
-          'Portfolio of Fatma Yaren Birben, a multilingual Search Quality and AI Evaluation Specialist.',
-      },
+      { property: 'og:description', content: 'Portfolio of Fatma Yaren Birben, a multilingual Search Quality and AI Evaluation Specialist.' },
       { property: 'og:image', content: 'https://yarenbirben.com.tr/assets/og-image.jpg?v=3' },
       { property: 'og:image:type', content: 'image/jpeg' },
       { property: 'og:url', content: 'https://yarenbirben.com.tr/' },
       { property: 'og:type', content: 'website' },
       { property: 'og:site_name', content: 'Fatma Yaren Birben Portfolio' },
-
       { name: 'twitter:card', content: 'summary_large_image' },
       { name: 'twitter:title', content: 'Fatma Yaren Birben | Portfolio' },
-      {
-        name: 'twitter:description',
-        content:
-          'Portfolio of Fatma Yaren Birben, a multilingual Search Quality and AI Evaluation Specialist.',
-      },
+      { name: 'twitter:description', content: 'Portfolio of Fatma Yaren Birben, a multilingual Search Quality and AI Evaluation Specialist.' },
       { name: 'twitter:image', content: 'https://yarenbirben.com.tr/assets/og-image.jpg?v=3' },
     ],
     links: [{ rel: 'icon', href: '/assets/yb-heart-logo.png?v=2' }],
@@ -58,7 +44,6 @@ function SiteLayout() {
         <Link to="/" className="brand" aria-label="Fatma Yaren Birben, home">
           <img src="/assets/yb-heart-logo.png" alt="yb with a heart" />
         </Link>
-
         <nav className="nav-links" aria-label="Main navigation">
           {navigation.map((item) => (
             <Link key={item.to} to={item.to} activeProps={{ className: 'active' }}>
@@ -66,18 +51,14 @@ function SiteLayout() {
             </Link>
           ))}
         </nav>
+        <a href="/contact#contact-section" className="header-cta">Say hello</a>
       </header>
-
-      <main>
-        <Outlet />
-      </main>
-
+      <main><Outlet /></main>
       <footer className="site-footer">
         <div>
           <span className="eyebrow">Based in Türkiye · Working globally</span>
           <p>Thoughtful human judgment for better machine intelligence.</p>
         </div>
-
         <div className="footer-mark">
           Made with <Heart size={15} fill="currentColor" /> by Yaren
         </div>
