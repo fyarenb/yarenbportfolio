@@ -4255,3 +4255,13 @@ body {
     font-size: 6.24pt !important;
   }
 }
+
+
+/* Keep the Say Hello arrow vertically aligned and proportional to its text */
+.header-cta svg {
+  width: 1em !important;
+  height: 1em !important;
+  flex: 0 0 1em !important;
+  display: block !important;
+  vertical-align: middle !important;
+}
