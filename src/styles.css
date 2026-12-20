@@ -4230,6 +4230,7 @@ body {
   justify-content: center !important;
   gap: 3px !important;
   padding: 9px 12px !important;
+  font-size: 14pt !important;
   border: 2px solid var(--green) !important;
   background: transparent !important;
   color: var(--ink) !important;
