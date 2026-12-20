@@ -4203,3 +4203,21 @@ body {
     margin-bottom: 0 !important;
   }
 }
+
+
+/* Header CTA: simple text link with directional arrow, no button frame */
+.header-cta {
+  border: 0 !important;
+  padding: 8px 0 !important;
+  background: transparent !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+}
+.header-cta:hover {
+  color: var(--green-dark) !important;
+  background: transparent !important;
+  transform: translateX(3px) !important;
+  box-shadow: none !important;
+}
